@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sudoku Master — Mango Games</title>
+<style>
+  :root {
+    --primary: #16a596;
+    --primary-dark: #0e6b60;
+    --bg: #f4f7f6;
+    --text: #1c2b28;
+    --text-secondary: #5b6d68;
+    --card: #ffffff;
+    --border: #e1e8e6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 64px 24px 80px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.4rem;
+    margin: 16px 0 8px;
+  }
+  header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    background: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  }
+  main {
+    max-width: 720px;
+    margin: -48px auto 0;
+    padding: 0 24px 64px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  }
+  .card h2 {
+    margin-top: 0;
+    color: var(--primary-dark);
+  }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+  }
+  .features li {
+    background: var(--bg);
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+  }
+  .features li strong {
+    display: block;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+  }
+  footer a { color: var(--primary-dark); }
+  nav.links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  nav.links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid rgba(255,255,255,0.4);
+    padding-bottom: 2px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="icon">🔢</div>
+    <h1>Sudoku Master</h1>
+    <p>Classic sudoku with a real online multiplayer twist. Race friends in real time, climb the leaderboard, and play a new daily puzzle every day.</p>
+    <nav class="links">
+      <a href="./support.html">Support</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>What's inside</h2>
+      <ul class="features">
+        <li><strong>Five difficulty levels</strong>Easy, Medium, Hard, Expert, and Master — each hand-graded by solving technique, not just clue count.</li>
+        <li><strong>Real 1v1 races</strong>Quick Match pairs you with a similarly-leveled opponent, or invite a friend with a room code.</li>
+        <li><strong>Daily Challenge</strong>Everyone solves the same puzzle once a day, with a shared leaderboard by completion time.</li>
+        <li><strong>XP &amp; Levels</strong>100 levels of progression that unlock harder puzzles as you improve.</li>
+        <li><strong>Play your way</strong>Notes, undo, hints, and auto-check — all with generous free allowances.</li>
+        <li><strong>Light &amp; dark mode</strong>Matches your system appearance automatically.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Get in touch</h2>
+      <p>Questions, bug reports, or feedback — we'd love to hear from you. Visit the <a href="./support.html">support page</a> for contact details.</p>
+    </div>
+  </main>
+
+  <footer>
+    Sudoku Master is developed by Mango Games.<br>
+    &copy; 2026 Mango Games. All rights reserved.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — Sudoku Master</title>
+<style>
+  :root {
+    --primary: #16a596;
+    --primary-dark: #0e6b60;
+    --bg: #f4f7f6;
+    --text: #1c2b28;
+    --text-secondary: #5b6d68;
+    --card: #ffffff;
+    --border: #e1e8e6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 40px 24px;
+    text-align: center;
+  }
+  header a { color: white; opacity: 0.9; }
+  main {
+    max-width: 720px;
+    margin: 32px auto 64px;
+    padding: 0 24px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 20px;
+  }
+  h2 { color: var(--primary-dark); margin-top: 0; }
+  a { color: var(--primary-dark); }
+  .email-btn {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 999px;
+    margin-top: 8px;
+  }
+  details {
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+  }
+  details:last-child { border-bottom: none; }
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+  }
+  details p { color: var(--text-secondary); margin: 10px 0 0; }
+</style>
+</head>
+<body>
+  <header>
+    <a href="./index.html">← Sudoku Master</a>
+    <h1>Support</h1>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Contact us</h2>
+      <p>Running into a bug, have feedback, or need help with your account? Email us directly and we'll get back to you as soon as we can.</p>
+      <a class="email-btn" href="mailto:kocyigit.vdt@gmail.com">kocyigit.vdt@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>I lost my progress after reinstalling the app</summary>
+        <p>Sudoku Master uses an anonymous account tied to your device, so progress isn't currently transferable between devices or reinstalls. We're aware this is a limitation — email us if this happened and we may be able to help recover your stats by username.</p>
+      </details>
+
+      <details>
+        <summary>How does matchmaking decide difficulty?</summary>
+        <p>Quick Match looks at both players' levels (1–100) and picks the difficulty tier belonging to whichever player has the lower level, so the puzzle is always fair for the less experienced player.</p>
+      </details>
+
+      <details>
+        <summary>How do Undo, Erase, and Hint work?</summary>
+        <p>Each game gives you 2 free uses of Undo, Erase, and Hint. Once you run out, you can watch a short rewarded ad to refill that action back to 2 uses for the current game.</p>
+      </details>
+
+      <details>
+        <summary>Can I play the Daily Challenge more than once?</summary>
+        <p>No — everyone gets the same puzzle once per calendar day, and results feed into a shared daily leaderboard sorted by completion time.</p>
+      </details>
+
+      <details>
+        <summary>How do I delete my data?</summary>
+        <p>Email us at the address above with your in-app username and we'll remove your profile, stats, and match history. See our <a href="./privacy.html">Privacy Policy</a> for details.</p>
+      </details>
+    </div>
+  </main>
+</body>
+</html>
